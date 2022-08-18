@@ -1,4 +1,6 @@
-## Old Infrastructure
+Welcome to HexLab's API wiki! This documentation covers most of the information you'll need about how this system works and how to develop on it.
+
+# Motivation
 
 Before this repo and initiative was started in early 2022, all of HexLab's projects existed with
 their own separate client/server systems. Each individual project (ex. registration, prizes,
@@ -16,8 +18,6 @@ fell out of development and it became extremely tough to manage our infrastructu
 Kubernetes is a very powerful platform, but has a steep learning curve and requires an extensive
 amount of management. 
 
-## Problems
-
 As HexLab's services and offerings began to grow, we saw an increased need for service-to-service
 communication (ex. prizes wanting to check if a user was registered for an event, timber wanting to
 give participants points for submitting a project, etc.). As each server handled authentication
@@ -34,3 +34,7 @@ service-to-service communication can be easily handled and common libraries can 
 We have worked to sunset the old platform, and move
 towards a simpler approach with [Google Cloud Run](https://cloud.google.com/run) and
 [Cloudflare Pages](https://pages.cloudflare.com/).
+
+# Attribution
+
+This project was inspired by [HackIllinois API repository](https://github.com/HackIllinois/api).
