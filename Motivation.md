@@ -1,5 +1,3 @@
-# Motivation
-
 ## Old Infrastructure
 
 Before this repo and initiative was started in early 2022, all of HexLab's projects existed with
