@@ -1,5 +1,3 @@
-# Welcome
-
 Welcome to HexLab's API wiki! This documentation covers most of the information you'll need about how this system works and how to develop on it.
 
 # Motivation
